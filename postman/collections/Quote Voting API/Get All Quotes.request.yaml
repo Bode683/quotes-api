@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{base_url}}/quotes"
+method: GET
+order: 1000
+tests:
+  - name: Status is 200
+    script: pm.response.to.have.status(200);
+  - name: Response is an array
+    script: pm.expect(pm.response.json()).to.be.an('array');

@@ -1,0 +1,9 @@
+name: Development
+id: ""
+_postman_variable_scope: environment
+
+values:
+  - key: base_url
+    value: "http://localhost:3000"
+    type: default
+    enabled: true

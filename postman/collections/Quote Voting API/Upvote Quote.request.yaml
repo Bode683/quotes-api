@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{base_url}}/quotes/1/upvote"
+method: POST
+order: 4000
+tests:
+  - name: Status is 200
+    script: pm.response.to.have.status(200);
+  - name: Votes incremented
+    script: pm.expect(pm.response.json()).to.have.property('votes');

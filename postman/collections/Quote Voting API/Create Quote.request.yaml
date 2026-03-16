@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{base_url}}/quotes"
+method: POST
+order: 3000
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: >-
+    {
+      "text": "The future belongs to those who believe in the beauty of their dreams.",
+      "author": "Eleanor Roosevelt"
+    }
+tests:
+  - name: Status is 201
+    script: pm.response.to.have.status(201);
+  - name: Response has id field
+    script: pm.expect(pm.response.json()).to.have.property('id');

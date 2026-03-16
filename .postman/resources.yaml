@@ -1,0 +1,18 @@
+version: "1"
+
+workspace:
+  id: "100ad08d-df70-4c6e-aba3-ba65d8cc448e"
+  name: "tutorials"
+
+collections:
+  - path: postman/collections/Quote Voting API
+    id: ""
+    name: "Quote Voting API"
+
+environments:
+  - path: postman/environments/development.yaml
+    id: ""
+    name: "Development"
+  - path: postman/environments/staging.yaml
+    id: ""
+    name: "Staging"

@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{base_url}}/quotes/1"
+method: DELETE
+order: 6000
+tests:
+  - name: Status is 200
+    script: pm.response.to.have.status(200);
+  - name: Response has id field
+    script: pm.expect(pm.response.json()).to.have.property('id');
